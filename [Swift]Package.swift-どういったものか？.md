@@ -17,30 +17,31 @@ Swiftでのモジュールとして体を成すために必要不可欠である
 import PackageDescription
 
 let package = Package(
-    name: "TokamakHTMLFunctionBuilder",
+    name: "Sample",
     platforms: [.macOS(.v11)],
     products: [
-        // Products define the executables and libraries a package produces, and make them visible to other packages.
         .library(
-            name: "TokamakHTMLFunctionBuilder",
-            targets: ["TokamakHTMLFunctionBuilder"]),
+            name: "Sample",
+            targets: ["Sample"]),
     ],
     dependencies: [
-        .package(name: "Tokamak", 
-                 url: "https://github.com/TokamakUI/Tokamak", 
-                 Version(0,6,1) ..< Version(0,7,0)),
+        .package(name: "SampleModuleA", 
+                 url: "https://github.com/***/SampleModuleA", 
+                 Version(0,1,0) ..< Version(1,0,0)),
+        .package(name: "SampleModuleB", 
+                 url: "https://github.com/***/SampleModuleB", 
+                 from: "0.5.0",
     ],
     targets: [
-        // Targets are the basic building blocks of a package. A target can define a module or a test suite.
-        // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .target(
             name: "TokamakHTMLFunctionBuilder",
             dependencies: [
-                .product(name: "TokamakShim", package: "Tokamak")
+                "SampleModuleA",
+                "SampleModuleB"
             ]),
         .testTarget(
-            name: "TokamakHTMLFunctionBuilderTests",
-            dependencies: ["TokamakHTMLFunctionBuilder"]),
+            name: "SampleTests",
+            dependencies: ["Sample"]),
     ]
 )
 
