@@ -8,8 +8,11 @@
 
 Swiftはプログラミング言語であり、公式提供はAppleが行なっている
 
-更にAppleはSwiftを利用してGUIを作成することができる仕組みとしてSwiftUIというものを提供している
+更にAppleはSwiftを利用してGUIを作成することができる仕組みとして  
+SwiftUIというものを提供している
 
-ただSwiftUIはApple Platformでしか動くことを想定していないためWebのようなプラットフォームでは動かない
+ただSwiftUIはApple Platformでしか動くことを想定していないため  
+Webのようなプラットフォームでは動かない
 
-そこでSwiftUIをオープンソースとして模倣し、Webプラットフォームでも使えるようにしようというプロジェクトがTokamakである
+そこでSwiftUIをオープンソースとして模倣し、Webプラットフォームでも  
+使えるようにしようというプロジェクトがTokamakである
