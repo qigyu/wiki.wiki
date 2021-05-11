@@ -6,7 +6,7 @@
 
 <img src="https://github.com/TokamakUI/Tokamak/raw/main/Sources/TokamakDemo/logo-header.png" width="300px" />
 
-Swiftはプログラミング言語であり、公式提供としてAppleが行なっている
+Swiftはプログラミング言語であり、公式提供はAppleが行なっている
 
 更にAppleはSwiftを利用してGUIを作成することができる仕組みとしてSwiftUIというものを提供している
 
