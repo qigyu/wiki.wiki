@@ -30,3 +30,23 @@ WebページはHTMLと一括りで言われることが多いが、
 | 骨組み | HTML | ティンペット |
 | 見た目 | CSS | パーツ |
 | 動作 | JS | メダル |
+
+### HTML
+
+HTMLの仕様は単純であり、抽象化するとこのような定義になる
+
+```
+<{tag_name} {attributes}>
+    ...
+</{tag_name}>
+
+<{tag_name} {attributes} />
+```
+
+### CSS
+
+xxx
+
+### JS
+
+xxx
