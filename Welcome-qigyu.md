@@ -1,4 +1,4 @@
-# qigyu swift code wiki
+# qigyu wiki
 
 ここはqigyuにおける活動を助けるための情報をまとめるWiki
 
