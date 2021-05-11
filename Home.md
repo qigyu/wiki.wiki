@@ -1,3 +1,3 @@
 # qigyu swift code wiki
 
-ここはqigyuにおけるSwiftのコードのドキュメント
+ここはqigyuにおける活動を助けるための情報をまとめるWiki
