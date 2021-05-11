@@ -18,6 +18,7 @@ git init
 ```sh
 # 例として「追加したテキスト.txt」というファイルを作成する
 touch 追加したテキスト.txt
+
 git add 追加したテキスト.txt
 git commit -m "テキストファイルを追加"
 git push
