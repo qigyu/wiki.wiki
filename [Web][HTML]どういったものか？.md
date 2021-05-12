@@ -35,18 +35,28 @@ WebページはHTMLと一括りで言われることが多いが、
 
 HTMLの仕様は単純であり、抽象化するとこのような定義になる
 
-```
+```html
 <{tag_name} {attributes}>
     ...
 </{tag_name}>
-
-<{tag_name} {attributes} />
 ```
+
+タグ名を指定してattribute（属性）を追加していく
+
+```html
+<tag attr1="1" attr2>
+    <child />
+</tag>
+```
+
+どのタグにどのようなattributeを指定できるかどうかは、公式docを見ると良い
+
+[W3C - HTML Reference](https://www.w3schools.com/tags/tag_abbr.asp)
 
 ### CSS
 
-xxx
+`TBD`
 
 ### JS
 
-xxx
+`TBD`
