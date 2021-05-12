@@ -9,7 +9,7 @@
 
 Gitを使う上でのベースの考え方がある
 
-![](http://www.growingwiththeweb.com/images/2014/02/23/git-tree.png)
+![](https://miro.medium.com/max/1204/1*CtNHwN9T9zYHVPKBHzeWnQ.png)
 
 Gitはこのように作業履歴をツリー構造で管理しているため、  
 突然何も関連性のないコミットが増えたりということはない
