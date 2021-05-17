@@ -44,7 +44,7 @@ CSSでは `flex-direction` の定義を指している
 
 | styleの指定 | directionの方向 | イメージ |
 | --- | --- | --- |
-| flex-direction: row; | 左から右 | a ➡︎ b ➡︎ c |
-| flex-direction: row-reverse; | 右から左 | a ⬅︎ b ⬅︎ c
-| flex-direction: column; | 上から下 | a <br /> ⬇︎ <br /> b <br/> ⬇︎ <br /> c |
-| flex-direction: column-reverse; | 下から上 | a <br /> ⬆︎ <br /> b <br/> ⬆︎ <br /> c |
+| flex-direction: row; | 左から右 | a ➡︎ b ➡︎ c ➡︎ ⬜️ |
+| flex-direction: row-reverse; | 右から左 | ⬜️ ⬅︎ c ⬅︎ b ⬅︎ a |
+| flex-direction: column; | 上から下 | a <br /> ⬇︎ <br /> b <br/> ⬇︎ <br /> c ⬇︎ <br /> ⬜️ |
+| flex-direction: column-reverse; | 下から上 | ⬜️ <br /> c <br /> ⬆︎ <br /> b <br/> ⬆︎ <br /> a |
