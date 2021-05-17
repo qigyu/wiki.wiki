@@ -8,8 +8,8 @@
 
 Flexboxにはboxという単語が入っている通り「箱」と見立ててレイアウトを組んでいく
 
-この箱の中は地球でいう重力のような作用をする軸の仕組みがあり、2つの軸が存在しており、  
-その種類として `主軸 (main axis)` と `交差軸 (cross axis)` がある
+この箱の中は地球でいう重力のような作用をする2つの軸が存在しており、  
+種類として `主軸 (main axis)` と `交差軸 (cross axis)` がある
 
 CSSでは `flex-direction` の定義を指す
 
@@ -33,4 +33,8 @@ CSSでは `flex-direction` の定義を指す
 **交差軸**
 
 ![](https://mdn.mozillademos.org/files/15616/Basics3.png)
+
+このようにflexboxの空間として、設置される要素が重なった場合での  
+描画のルールが変わってくる  
+ちなみに主軸をx軸ではなく、Y軸としたい場合 `flex-direction: column` となる
 
