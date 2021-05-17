@@ -4,7 +4,26 @@
 
 ![](https://developer.mozilla.org/files/3739/flex_terms.png)
 
-### flex-direction 2つの軸
+
+### フレックスコンテナ - `display: flex | flex-inline`
+
+フレックスボックス（Flexbox）を使ったレイアウトを行う仕組みが作動する空間のことを  
+「フレックスコンテナ」といい、その仕組みのことを「フレックスボックスレイアウト」という
+
+フレックスコンテナを作るためには、その対象としたい領域のHTMLタグに対して  
+`display` プロパティの値を `flex` もしくは `inline-flex` に設定する
+
+https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Flexible_Box_Layout
+
+具体的にHTMLとして書くと以下のようになる
+
+`<div style="display: flex;">{フレックスボックスレイアウトの内容...}</div>`
+
+```
+※ 以降の説明で出てくるHTMLはここで説明した外側のタグが挿入されていることとする
+```
+
+### 2つの軸 - `flex-direction`
 
 Flexboxにはboxという単語が入っている通り「箱」と見立ててレイアウトを組んでいく
 
@@ -53,4 +72,3 @@ https://developer.mozilla.org/ja/docs/Web/CSS/flex-direction
 | flex-direction: column; | 上から下 | a <br /> ⬇︎ <br /> b <br/> ⬇︎ <br /> c <br /> ⬇︎ <br /> ⬜️ |
 | flex-direction: column-reverse; | 下から上 | ⬜️ <br /> c <br /> ⬆︎ <br /> b <br/> ⬆︎ <br /> a |
 
-### xxx
