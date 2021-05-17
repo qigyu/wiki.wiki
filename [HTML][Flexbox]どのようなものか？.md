@@ -4,7 +4,7 @@
 
 ![](https://developer.mozilla.org/files/3739/flex_terms.png)
 
-### 2つの軸
+### flex-direction 2つの軸
 
 Flexboxにはboxという単語が入っている通り「箱」と見立ててレイアウトを組んでいく
 
