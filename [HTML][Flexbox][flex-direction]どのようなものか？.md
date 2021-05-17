@@ -1,0 +1,35 @@
+## Description
+
+[**ウェブ開発を学ぶ > CSS > CSS レイアウト > フレックスボックス > Change language | MDN Web Japan**](https://developer.mozilla.org/ja/docs/Learn/CSS/CSS_layout/Flexbox)
+
+![](https://developer.mozilla.org/files/3739/flex_terms.png)
+
+### 2つの軸
+
+Flexboxにはboxという単語が入っている通り「箱」と見立ててレイアウトを組んでいく
+
+この箱の中は地球でいう重力のような作用をする軸の仕組みがあり、2つの軸が存在しており、  
+その種類として `主軸 (main axis)` と `交差軸 (cross axis)` がある
+
+CSSでは `flex-direction` の定義を指す
+
+例えばHTMLでa, b, cと重ねて横に並べて表示したい場合は、
+
+```html
+<div style="flex-direction: row;">
+  <div>a</div>
+  <div>b</div>
+  <div>c</div>
+</div>
+```
+
+主軸をX軸として置き、  
+`flex-direction: row` と書いて反映する
+
+**主軸**
+
+![](https://mdn.mozillademos.org/files/15614/Basics1.png)
+
+**交差軸**
+
+![](https://mdn.mozillademos.org/files/15616/Basics3.png)
