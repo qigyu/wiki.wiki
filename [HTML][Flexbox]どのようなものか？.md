@@ -42,6 +42,8 @@ CSSでは `flex-direction` の定義を指している
 
 **flex-directionの種類**
 
+https://developer.mozilla.org/ja/docs/Web/CSS/flex-direction
+
 イメージとしてa, b, cという連続したタグがあると仮定して、空白（⬜️）が開く端を表現している
 
 | styleの指定 | directionの方向 | イメージ |
