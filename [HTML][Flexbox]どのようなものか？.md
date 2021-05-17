@@ -53,4 +53,10 @@ https://developer.mozilla.org/ja/docs/Web/CSS/flex-direction
 | flex-direction: column; | 上から下 | a <br /> ⬇︎ <br /> b <br/> ⬇︎ <br /> c <br /> ⬇︎ <br /> ⬜️ |
 | flex-direction: column-reverse; | 下から上 | ⬜️ <br /> c <br /> ⬆︎ <br /> b <br/> ⬆︎ <br /> a |
 
+        <div style="display: flex; flex-direction: row;">
+          <div>One</div>
+          <div>Two</div>
+          <div>Three</div>
+        </div>
+
 ### xxx
