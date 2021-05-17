@@ -17,10 +17,13 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Flexible_Box_Layout
 
 具体的にHTMLとして書くと以下のようになる
 
-`<div style="display: flex;">{フレックスボックスレイアウトの内容...}</div>`
+`<div style="display: flex;">{フレックスボックスレイアウトの内容...}</div>`  
+`※ 以降の説明で出てくるHTMLはここで説明した外側のタグが挿入されていることとする`
 
-```
-※ 以降の説明で出てくるHTMLはここで説明した外側のタグが挿入されていることとする
+```html
+<div style="display: flex;">
+
+</div>
 ```
 
 ### 2つの軸 - `flex-direction`
