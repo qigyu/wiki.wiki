@@ -38,3 +38,5 @@ CSSでは `flex-direction` の定義を指している
 描画のルールが変わってくる  
 ちなみに主軸をx軸ではなく、Y軸としたい場合 `flex-direction: column` となる
 
+![](https://mdn.mozillademos.org/files/15615/Basics2.png)
+
