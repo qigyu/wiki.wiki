@@ -68,7 +68,7 @@ https://developer.mozilla.org/ja/docs/Web/CSS/flex-direction
 
 イメージとしてa, b, cという連続したタグがあると仮定して、空白（⬜️）が開く端を表現している
 
-| styleの指定 | directionの方向 | イメージ |
+| styleの指定 | 主軸の方向 | イメージ |
 | --- | --- | --- |
 | flex-direction: row; | X軸 - 左から右 | a ➡️ b ➡️ c ➡️ ⬜️ |
 | flex-direction: row-reverse; | X軸 - 右から左 | ⬜️ ⬅︎ c ⬅︎ b ⬅︎ a |
