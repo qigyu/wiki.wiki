@@ -36,7 +36,7 @@ CSSでは `flex-direction` の定義を指している
 
 このようにflexboxの空間として、設置される要素が重なった場合での  
 描画のルールが変わってくる  
-ちなみに主軸をx軸ではなく、Y軸としたい場合 `flex-direction: column` となる
+ちなみに主軸をX軸ではなく、Y軸としたい場合 `flex-direction: column` となる
 
 ![](https://mdn.mozillademos.org/files/15615/Basics2.png)
 
